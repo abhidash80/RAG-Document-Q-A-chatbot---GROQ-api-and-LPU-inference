@@ -1,0 +1,21 @@
+# UI and config
+streamlit
+python-dotenv
+
+# LangChain
+langchain
+langchain-core
+langchain-community
+langchain-classic
+langchain-text-splitters
+
+# Models
+langchain-groq
+langchain-ollama
+
+# Documents and search
+pypdf
+faiss-cpu
+
+# Optional: tracing
+langsmith
